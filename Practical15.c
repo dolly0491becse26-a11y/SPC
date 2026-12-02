@@ -1,0 +1,38 @@
+#include <stdio.h>
+
+int main()
+{
+    int i, j, k;
+
+    // Pattern A
+    printf("Pattern A:\n");
+
+    for(i = 1; i <= 6; i++)
+    {
+        for(j = 1; j <= i; j++)
+        {
+            printf("* ");
+        }
+        printf("\n");
+    }
+
+    // Pattern B
+    printf("\nPattern B:\n");
+
+    for(i = 1; i <= 6; i++)
+    {
+        for(j = 1; j <= 6 - i; j++)
+        {
+            printf(" ");
+        }
+
+        for(k = 1; k <= i; k++)
+        {
+            printf("* ");
+        }
+
+        printf("\n");
+    }
+
+    return 0;
+}
